@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:8989",
+  baseURL: "https://gamifieddsaserver.onrender.com",
   headers: {
     "Content-Type": "application/json",
   },
